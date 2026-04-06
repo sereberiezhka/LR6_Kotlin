@@ -1,4 +1,4 @@
-package com.example.lr6_kotlin // <-- ПРОВЕРЬ СВОЙ ПАКЕТ!
+package com.example.lr6_kotlin //
 
 import android.content.Context
 import android.view.ViewGroup
